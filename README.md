@@ -7,10 +7,10 @@ credentials, or local tooling in this repository.
 
 Standalone QCA and the comprehensive Viewer for Apple Silicon macOS and Windows
 are distributed through separate private binary-only repositories,
-`mt-hagar/hagrad-qca` and `mt-hagar/hagrad-viewer-downloads`. Website links go
-through GitHub sign-in directly to a DMG or EXE. GitHub checks private repository
-access before serving each file. There is no
-HAGRad signup or password form. Do not put a username, password, token, or signed
+`mt-hagar/hagrad-qca` and `mt-hagar/hagrad-viewer-downloads`, which only the
+owner can access. During development the website shows "Coming soon" instead of
+download links, and no one else can download the installers. There is no HAGRad
+signup or password form. Do not put a username, password, token, or signed
 storage URL in HTML, JavaScript, configuration, commits, or Pages artifacts.
 
 The website is publicly readable. Downloads are not. Keep research-use-only and
